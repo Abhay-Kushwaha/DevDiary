@@ -1,0 +1,76 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  /* full viewport height */
+}
+
+main {
+  flex: 1;
+  /* pushes footer down */
+}
+
+footer {
+  margin-top: auto;
+  /* stick footer at bottom */
+}
+
+/* Spinner code start  */
+.spinner-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #fdfcfb;
+    font-family: 'Segoe UI', sans-serif;
+    color: #444;
+  }
+  
+  .typing-dots {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .typing-dots span {
+    width: 16px;
+    height: 16px;
+    background-color: #3498db;
+    border-radius: 50%;
+    animation: bounce 1.4s infinite ease-in-out both;
+  }
+  
+  .typing-dots span:nth-child(1) {
+    animation-delay: -0.32s;
+  }
+  .typing-dots span:nth-child(2) {
+    animation-delay: -0.16s;
+  }
+  .typing-dots span:nth-child(3) {
+    animation-delay: 0s;
+  }
+  
+  @keyframes bounce {
+    0%, 80%, 100% {
+      transform: scale(0);
+    } 
+    40% {
+      transform: scale(1);
+    }
+  }
+
+/* App.css for details.jsx (comments) */  
+.comment-box, .reply-box {
+    word-wrap: break-word; 
+    overflow-wrap: break-word; 
+    white-space: normal; 
+    max-width: 50vw;
+}
+  
